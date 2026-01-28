@@ -1,0 +1,17 @@
+{
+  "name": "class-2",
+  "version": "1.0.0",
+  "description": "This is my Class-2 of Express js of my studing journey",
+  "license": "ISC",
+  "author": "Muhammad Shayan",
+  "type": "commonjs",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node src/app.js",
+    "dev": "nodemon src/app.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
